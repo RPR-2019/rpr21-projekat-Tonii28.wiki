@@ -14,4 +14,13 @@
 
 8. U slučaju da prethodnim pitanjima nisu pokrivene sve funkcionalnosti za koje smatrate da aplikacija mora imati, molim Vas na sugestiju.
 
+### Odgovori:
+1. Aplikacija je namjenjena kupcima.
+2. Aplikacija treba da ima predefinisane proizvode, korisnik ima svoje podatke koje mora unijeti i moze ih editovati kad god hoce (ime, prezime, email, username i password)
+3. Aplikacija mora imati više razlicitih prozora (prozor za log in koji ce sadrzavati username i password unos polja - OBAVEZNO, prozor gdje korisnik moze listati svaki proizvod apoteke sa nekim detaljima o svakom, svaki klik na proizvod ce otvoriti novi prozor sa detaljnim specifikacijama artikla i slikom po mogucnosti, korisnik također može tražiti artikal po imenu ili namjeni neka to budu 2 filtera).
+4. Aplikaciji mogu pristupiti korisnici koji imaju account i gosti.
+5. Pošto je aplikacija jednostavnija za uraditi samo za kupca ne treba ovo implementirati.
+6. Da.
+7. Osim prozora za log in sa 2 input polja za username i password ostatak izgleda mozete sami smisliti.
+8. Nemam dodatnih zahtjeva.
 
